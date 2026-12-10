@@ -1,0 +1,4 @@
+de9c4efa28fabe8d02262b01ae54a3a0bc4f311dd8a0f69583be922857f05a2e  Llama-3.2-3B-Instruct-F16.gguf
+8be0a28d0390ee04e9ee0373a71a6da6e5f6cc9b0832baa33fc5bd0d175b314e  Llama-3.2-3B-Instruct-Q4_K_M.gguf
+13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55  hf/Llama-3.2-3B-Instruct/model-00001-of-00002.safetensors
+7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c  hf/Llama-3.2-3B-Instruct/model-00002-of-00002.safetensors

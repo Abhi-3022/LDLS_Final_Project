@@ -1,0 +1,47 @@
+{
+  "check": "C1 behaviour log-probs",
+  "run": "runs/round0",
+  "completions": 20,
+  "tokens": 1291,
+  "tolerance": 0.001,
+  "replay": {
+    "max_abs_diff": 0.0,
+    "tokens_identical": true,
+    "pass": true
+  },
+  "one_pass": {
+    "max_abs_diff": 0.595459283488605,
+    "mean_abs_diff": 0.02398651932290457,
+    "median_abs_diff": 0.0016779308913292823,
+    "p99_abs_diff": 0.25281634516204915,
+    "frac_tokens_over_tol": 0.5375677769171185,
+    "first_token_max_abs_diff": 0.36960464741765264,
+    "completions_within_tol": 0
+  },
+  "sampler": {
+    "G": 8,
+    "chain": "softmax(logits/T) -> inverse-CDF sample (hand-written, no llama_sampler)",
+    "flash_attn": true,
+    "kv_unified": true,
+    "lora": "",
+    "lora_scale": 1.0,
+    "max_new_tokens": 384,
+    "min_p": 0.0,
+    "mode": "shared",
+    "model_desc": "llama 1B Q4_K - Medium",
+    "model_file": "/Home/abhisheky/Final_project_ldls/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "n_batch": 2048,
+    "n_ctx": 16186,
+    "n_ubatch": 512,
+    "repack": true,
+    "repeat_penalty": 1.0,
+    "seed": 1000,
+    "tasks_per_batch": 4,
+    "temperature": 1.0,
+    "threads": 32,
+    "top_k": 0,
+    "top_p": 1.0,
+    "type_kv": "f16"
+  },
+  "pass": true
+}

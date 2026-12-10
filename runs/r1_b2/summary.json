@@ -1,0 +1,16 @@
+{
+  "groups_total": 212,
+  "zero_variance_groups": 132,
+  "groups_trained": 80,
+  "completions_learned_from": 640,
+  "steps": 40,
+  "naive": false,
+  "clip_eps": 0.2,
+  "trunc_c": 2.0,
+  "kl_beta": 0.02,
+  "lr": 3e-05,
+  "epochs": 2,
+  "tasks_per_step": 4,
+  "std_normalize": true,
+  "seconds": 50.45895481109619
+}

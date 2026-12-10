@@ -1,0 +1,30 @@
+{
+  "name": "naive_r1",
+  "lora": "runs/r1_naive/adapter.gguf",
+  "split": "heldout",
+  "tasks": 40,
+  "samples_per_task": 16,
+  "seed": 7,
+  "pass@1": 0.1421875,
+  "pass@8": 0.3229040404040404,
+  "pass@1_by_tier": {
+    "1": 0.05,
+    "2": 0.51875,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@8_by_tier": {
+    "1": 0.29333333333333333,
+    "2": 0.9982828282828283,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@1_by_template": {
+    "T05": 0.05,
+    "T10": 0.51875,
+    "T17": 0.0,
+    "T23": 0.0
+  },
+  "format_ok": 0.9859375,
+  "mean_completion_tokens": 150.26875
+}

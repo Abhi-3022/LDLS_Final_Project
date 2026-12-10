@@ -1,0 +1,23 @@
+{
+  "check": "C4 on-policy limit",
+  "dtype": "float64",
+  "n_completions": 8,
+  "n_tokens": 43,
+  "results": {
+    "beta=0.0": {
+      "max_abs_grad_diff": 0.0,
+      "max_abs_grad": 0.2334591631179137,
+      "relative": 0.0,
+      "clip_active_tokens": 0.0,
+      "pass": true
+    },
+    "beta=0.02": {
+      "max_abs_grad_diff": 0.0,
+      "max_abs_grad": 0.2334591631179137,
+      "relative": 0.0,
+      "clip_active_tokens": 0.0,
+      "pass": true
+    }
+  },
+  "pass": true
+}

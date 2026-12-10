@@ -1,0 +1,15 @@
+{
+  "completions_learned_from": 640,
+  "desirable": 180,
+  "undesirable": 460,
+  "zero_variance_groups_included": 0,
+  "zero_variance_groups_total": 132,
+  "beta": 0.1,
+  "w_desirable": 2.5555555555555554,
+  "w_undesirable": 1.0,
+  "reference": "ref",
+  "steps": 40,
+  "lr": 2e-05,
+  "epochs": 2,
+  "seconds": 94.4503116607666
+}

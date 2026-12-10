@@ -1,0 +1,51 @@
+{
+  "check": "C5 round trip",
+  "run": "runs/r1_dpo",
+  "path": "convert_lora_to_gguf.py + --lora on Q4_K_M base",
+  "n_prompts": 20,
+  "max_new_tokens": 128,
+  "ppl_sample_completions": 40,
+  "base_reference": {
+    "exact_match_rate": 0.0,
+    "mean_common_prefix_frac": 0.23383945672712675,
+    "ppl_hf": 1.7451975847040713,
+    "ppl_gguf": 1.6879907491552764
+  },
+  "base_f16_reference": {
+    "exact_match_rate": 1.0,
+    "mean_common_prefix_frac": 1.0
+  },
+  "conversion_f16": {
+    "exact_match_rate": 0.95,
+    "mean_common_prefix_frac": 0.9910714285714285,
+    "ppl_hf_merged_fp32": 1.750597062337783,
+    "ppl_gguf_f16_lora": 1.7506055158410603
+  },
+  "trained": {
+    "exact_match_rate": 0.1,
+    "mean_common_prefix_frac": 0.2721953542668662,
+    "ppl_hf_merged": 1.750597062337783,
+    "ppl_gguf_lora": 1.7112365674866112
+  },
+  "adapter_changes_outputs": {
+    "exact_match_rate": 0.3,
+    "mean_common_prefix_frac": 0.44317545209603953
+  },
+  "examples": [
+    {
+      "task": "T05-01",
+      "hf": "```sql\nSELECT name \nFROM students \nWHERE program = 'MTech' AND hostel = 'Nilgiri' AND cgpa < 6.0;\n```\n\nThis query will return the names of MTech students in the Nilgiri hostel whose CGPA is less than 6.0.",
+      "gguf": "```sql\nSELECT name \nFROM students \nWHERE home_state = 'Nilgiri' AND cgpa < 6.0;\n```\n\nThis query will return the names of MTech students in the Nilgiri hostel whose CGPA is less than 6.0."
+    },
+    {
+      "task": "T05-02",
+      "hf": "```sql\nSELECT name\nFROM students\nWHERE program = 'MTech'\nAND cgpa < 5.5\nAND hostel = 'Vindhya';\n```\n\nThis query will return the names of MTech students living in Vindhya with a CGPA below 5.5.",
+      "gguf": "```sql\nSELECT name \nFROM students \nWHERE program = 'MTech' \nAND hostel = 'Vindhya' \nAND cgpa < 5.5;\n```\n\nThis query will return the names of MTech students living in Vindhya with a CGPA below 5.5."
+    },
+    {
+      "task": "T05-03",
+      "hf": "```sql\nSELECT name \nFROM students \nWHERE home_state = 'Aravali' AND cgpa < 6.5;\n```\n\nThis query will return the names of PhD students in the Aravali hostel whose CGPA is less than 6.5.",
+      "gguf": "```sql\nSELECT name \nFROM students \nWHERE home_state = 'Aravali' AND cgpa < 6.5;\n```\n\nThis query will return the names of PhD students in the Aravali hostel whose CGPA is less than 6.5."
+    }
+  ]
+}

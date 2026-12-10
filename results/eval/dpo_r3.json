@@ -1,0 +1,31 @@
+{
+  "name": "dpo_r3",
+  "lora": "runs/r3_dpo/adapter.gguf",
+  "model": "/Home/abhisheky/Final_project_ldls/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+  "split": "heldout",
+  "tasks": 40,
+  "samples_per_task": 16,
+  "seed": 7,
+  "pass@1": 0.340625,
+  "pass@8": 0.49989121989121993,
+  "pass@1_by_tier": {
+    "1": 0.675,
+    "2": 0.6875,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@8_by_tier": {
+    "1": 0.9999145299145299,
+    "2": 0.9996503496503497,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@1_by_template": {
+    "T05": 0.675,
+    "T10": 0.6875,
+    "T17": 0.0,
+    "T23": 0.0
+  },
+  "format_ok": 0.99375,
+  "mean_completion_tokens": 121.478125
+}

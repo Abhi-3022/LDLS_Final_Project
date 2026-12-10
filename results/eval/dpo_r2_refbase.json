@@ -1,0 +1,30 @@
+{
+  "name": "dpo_r2_refbase",
+  "lora": "runs/r2_dpo_refbase/adapter.gguf",
+  "split": "heldout",
+  "tasks": 40,
+  "samples_per_task": 16,
+  "seed": 7,
+  "pass@1": 0.26875,
+  "pass@8": 0.4877777777777778,
+  "pass@1_by_tier": {
+    "1": 0.38125,
+    "2": 0.69375,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@8_by_tier": {
+    "1": 0.9511188811188811,
+    "2": 0.99999222999223,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@1_by_template": {
+    "T05": 0.38125,
+    "T10": 0.69375,
+    "T17": 0.0,
+    "T23": 0.0
+  },
+  "format_ok": 0.984375,
+  "mean_completion_tokens": 123.8578125
+}

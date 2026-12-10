@@ -1,0 +1,14 @@
+{
+  "chat_template_identical": true,
+  "tokenization_prompts_checked": 504,
+  "tokenization_mismatches": [],
+  "tokenization_identical": true,
+  "template_inserts_today_date": "Today Date: 08 Dec 2026",
+  "pinned_date": "26 Jul 2024",
+  "hf_loads": true,
+  "gguf_runs": true,
+  "hf_greedy": "```sql\nSELECT T1.name\nFROM students S\nJOIN enrollments E ON S.stu_id = E.stu_id\nJOIN courses C ON E.course_id = C.course_id\nJOIN offerings O ON C.course_id = O",
+  "gguf_greedy": "```sql\nSELECT T1.name FROM students AS T1 INNER JOIN enrollments AS T2 ON T1.stu_id = T2.stu_id INNER JOIN courses AS T3 ON T2.course_id = T3.course_id WHERE",
+  "greedy_common_prefix_tokens": 7,
+  "pass": true
+}

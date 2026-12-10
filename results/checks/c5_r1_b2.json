@@ -1,0 +1,51 @@
+{
+  "check": "C5 round trip",
+  "run": "runs/r1_b2",
+  "path": "convert_lora_to_gguf.py + --lora on Q4_K_M base",
+  "n_prompts": 20,
+  "max_new_tokens": 128,
+  "ppl_sample_completions": 40,
+  "base_reference": {
+    "exact_match_rate": 0.0,
+    "mean_common_prefix_frac": 0.23383945672712675,
+    "ppl_hf": 1.7451975847040713,
+    "ppl_gguf": 1.6879907491552764
+  },
+  "base_f16_reference": {
+    "exact_match_rate": 1.0,
+    "mean_common_prefix_frac": 1.0
+  },
+  "conversion_f16": {
+    "exact_match_rate": 0.8,
+    "mean_common_prefix_frac": 0.909733607537424,
+    "ppl_hf_merged_fp32": 1.7003707197695404,
+    "ppl_gguf_f16_lora": 1.7004029588769032
+  },
+  "trained": {
+    "exact_match_rate": 0.45,
+    "mean_common_prefix_frac": 0.6901048537474604,
+    "ppl_hf_merged": 1.7003707197695404,
+    "ppl_gguf_lora": 1.6394031972705916
+  },
+  "adapter_changes_outputs": {
+    "exact_match_rate": 0.2,
+    "mean_common_prefix_frac": 0.46187464215420426
+  },
+  "examples": [
+    {
+      "task": "T05-01",
+      "hf": "```sql\nSELECT name \nFROM students \nWHERE program = 'MTech' AND hostel = 'Nilgiri' AND cgpa < 6.0;\n```",
+      "gguf": "```sql\nSELECT name \nFROM students \nWHERE program = 'MTech' AND hostel = 'Nilgiri' AND cgpa < 6.0;\n```"
+    },
+    {
+      "task": "T05-02",
+      "hf": "```sql\nSELECT T1.name\nFROM students S\nJOIN enrollments E ON S.stu_id = E.stu_id\nJOIN courses C ON E.offering_id = C.course_id\nJOIN offerings O ON E.offering_id = O.offering_id\nJOIN faculty F ON O.fac_id = F.fac_id\nWHERE C.credits = 4\nAND F.designation = 'Associate Professor'\nAND S.cgpa < 5.5\nAND S.h",
+      "gguf": "```sql\nSELECT T1.name FROM students AS T1 INNER JOIN enrollments AS T2 ON T1.stu_id = T2.stu_id INNER JOIN courses AS T3 ON T2.offering_id = T3.course_id WHERE T3.level = 'PG' AND T3.credits = 4 AND T1.cgpa < 5.5 AND T1.hostel = 'Vindhya';\n```"
+    },
+    {
+      "task": "T05-03",
+      "hf": "```sql\nSELECT name \nFROM students \nWHERE home_state = 'Aravali' AND cgpa < 6.5;\n```",
+      "gguf": "```sql\nSELECT name \nFROM students \nWHERE home_state = 'Aravali' AND cgpa < 6.5;\n```"
+    }
+  ]
+}

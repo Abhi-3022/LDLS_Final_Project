@@ -1,0 +1,16 @@
+{
+  "check": "C3 DPO reference",
+  "beta": 0.1,
+  "n_pairs": 8,
+  "loss_when_policy_eq_ref": 0.6931471824645996,
+  "log2": 0.6931471805599453,
+  "pass_log2": true,
+  "trl_loss": 0.5874784588813782,
+  "our_loss": 0.5874776840209961,
+  "abs_diff": 7.748603820800781e-07,
+  "pass_trl": true,
+  "our_margin": 0.2252858281135559,
+  "our_accuracy": 1.0,
+  "trl_version": "1.19.0",
+  "pass": true
+}

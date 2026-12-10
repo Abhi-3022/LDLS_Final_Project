@@ -1,0 +1,56 @@
+{
+  "tasks": 40,
+  "G": 16,
+  "mean_reward": 0.1421875,
+  "k_hist": {
+    "0": 26,
+    "1": 1,
+    "2": 2,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 2,
+    "9": 3,
+    "10": 0,
+    "11": 2,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 0
+  },
+  "frac_k0": 0.65,
+  "frac_kG": 0.0,
+  "zero_variance_frac": 0.65,
+  "mean_completion_tokens": 150.26875,
+  "finish": {
+    "stop": 572,
+    "length": 68
+  },
+  "verifier_outcomes": {
+    "OperationalError": 374,
+    "result differs from gold on campus_v0": 129,
+    "ok": 91,
+    "more than one statement": 11,
+    "result differs from gold on campus_v1": 11,
+    "not a SELECT/WITH query": 10,
+    "no ```sql block": 9,
+    "result differs from gold on campus_v2": 3
+  },
+  "sampler_stats": {
+    "wall_s": 257.278148717,
+    "rollouts_per_hour": 8955.288319235951,
+    "prefill_tokens": 1666,
+    "prefill_tokens_per_task": 41.65,
+    "prompt_tokens_per_task": 597.4,
+    "decode_tokens": 95532,
+    "decode_tok_per_s": 398.3714458981175,
+    "kv_cells_peak": 7111,
+    "kv_mib_peak": 222.21875,
+    "peak_rss_gb": 1.8153457641601562,
+    "major_faults": 0
+  },
+  "pruned": false
+}

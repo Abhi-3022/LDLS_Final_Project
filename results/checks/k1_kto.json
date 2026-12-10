@@ -1,0 +1,18 @@
+{
+  "check": "K1 KTO reference (bonus)",
+  "beta": 0.1,
+  "n_examples": 16,
+  "loss_when_policy_eq_ref": 0.5,
+  "expected": 0.5,
+  "pass_half": true,
+  "trl_loss": 0.47188547253608704,
+  "our_loss": 0.4718853235244751,
+  "abs_diff": 1.4901161193847656e-07,
+  "pass_trl": true,
+  "trl_calculate_KL": true,
+  "z0": 2.2535758018493652,
+  "w_desirable": 1.0,
+  "w_undesirable": 1.0,
+  "trl_version": "1.19.0",
+  "pass": true
+}

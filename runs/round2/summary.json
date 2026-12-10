@@ -1,0 +1,47 @@
+{
+  "tasks": 212,
+  "G": 8,
+  "mean_reward": 0.3125,
+  "k_hist": {
+    "0": 95,
+    "1": 12,
+    "2": 12,
+    "3": 15,
+    "4": 15,
+    "5": 22,
+    "6": 19,
+    "7": 11,
+    "8": 11
+  },
+  "frac_k0": 0.4481132075471698,
+  "frac_kG": 0.05188679245283019,
+  "zero_variance_frac": 0.5,
+  "mean_completion_tokens": 122.47995283018868,
+  "finish": {
+    "stop": 1622,
+    "length": 74
+  },
+  "verifier_outcomes": {
+    "OperationalError": 743,
+    "ok": 530,
+    "result differs from gold on campus_v0": 367,
+    "more than one statement": 20,
+    "not a SELECT/WITH query": 17,
+    "no ```sql block": 16,
+    "result differs from gold on campus_v1": 3
+  },
+  "sampler_stats": {
+    "wall_s": 491.29392591699997,
+    "rollouts_per_hour": 12427.591056827945,
+    "prefill_tokens": 5718,
+    "prefill_tokens_per_task": 26.971698113207548,
+    "prompt_tokens_per_task": 594.2830188679245,
+    "decode_tokens": 206030,
+    "decode_tok_per_s": 443.0717354458883,
+    "kv_cells_peak": 7493,
+    "kv_mib_peak": 234.15625,
+    "peak_rss_gb": 1.8546524047851562,
+    "major_faults": 0
+  },
+  "pruned": false
+}

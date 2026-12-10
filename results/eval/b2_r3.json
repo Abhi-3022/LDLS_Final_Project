@@ -1,0 +1,31 @@
+{
+  "name": "b2_r3",
+  "lora": "runs/r3_b2/adapter.gguf",
+  "model": "/Home/abhisheky/Final_project_ldls/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+  "split": "heldout",
+  "tasks": 40,
+  "samples_per_task": 16,
+  "seed": 7,
+  "pass@1": 0.2921875,
+  "pass@8": 0.4836965811965812,
+  "pass@1_by_tier": {
+    "1": 0.45625,
+    "2": 0.7125,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@8_by_tier": {
+    "1": 0.9347940947940948,
+    "2": 0.99999222999223,
+    "3": 0.0,
+    "4": 0.0
+  },
+  "pass@1_by_template": {
+    "T05": 0.45625,
+    "T10": 0.7125,
+    "T17": 0.0,
+    "T23": 0.0
+  },
+  "format_ok": 0.9875,
+  "mean_completion_tokens": 114.828125
+}

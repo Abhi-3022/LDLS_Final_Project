@@ -1,0 +1,19 @@
+{
+  "tasks": 212,
+  "no_contrast": 132,
+  "dropped_len": 44,
+  "pairs": 81,
+  "completions_used": 162,
+  "lab_tool_pairs": 81,
+  "identical_to_lab_tool": true,
+  "mean_chars_chosen": 238.25925925925927,
+  "mean_chars_rejected": 246.98765432098764,
+  "lab_tool_report": [
+    "tasks: 212   with contrast: 80   no contrast (k=0 or k=G): 132",
+    "pairs written: 81 -> runs/round0/pairs.lab.jsonl   (dropped for length mismatch: 44)",
+    "",
+    "mean length in characters        chosen   rejected",
+    "  random pairing                    223        450",
+    "  length-matched pairing            238        247"
+  ]
+}

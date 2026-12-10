@@ -1,0 +1,14 @@
+{
+  "chat_template_identical": true,
+  "tokenization_prompts_checked": 504,
+  "tokenization_mismatches": [],
+  "tokenization_identical": true,
+  "template_inserts_today_date": "Today Date: 09 Dec 2026",
+  "pinned_date": "26 Jul 2024",
+  "hf_loads": true,
+  "gguf_runs": true,
+  "hf_greedy": "```sql\nSELECT name \nFROM students \nWHERE program = 'PhD' AND batch_year = 2023;\n```<|eot_id|>",
+  "gguf_greedy": "```sql\nSELECT name \nFROM students \nWHERE program = 'PhD' AND batch_year = 2023;\n```<|eot_id|>",
+  "greedy_common_prefix_tokens": 26,
+  "pass": true
+}

@@ -1,0 +1,10 @@
+{
+  "pairs": 117,
+  "completions_learned_from": 234,
+  "beta": 0.1,
+  "reference": "old",
+  "steps": 16,
+  "lr": 2e-05,
+  "epochs": 2,
+  "seconds": 24.216471195220947
+}
