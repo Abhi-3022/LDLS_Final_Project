@@ -1,0 +1,4 @@
+run,tasks,rollouts_per_hour,prefill_tokens_per_task,decode_tokens_per_s,peak_rss_mb,attended_prompt_tokens_per_seq,attended_prompt_kv_mib_per_seq,mean_reward,zero_grad_frac,reward_tier1,reward_tier2,reward_tier3,reward_tier4,zero_grad_tier1,zero_grad_tier2,zero_grad_tier3,zero_grad_tier4
+base,46,2700,36.8,79.9,1610,287.6,8.99,0.22,0.543,0.656,0.388,0.052,0.023,0.25,0.2,0.583,0.875
+dpo_r1,46,2535,36.8,80.2,1634,287.6,8.99,0.394,0.609,0.875,0.863,0.062,0.109,0.5,0.3,0.75,0.75
+b2_r1,46,2655,36.8,70.1,1633,287.6,8.99,0.28,0.543,0.797,0.463,0.115,0.031,0.375,0.2,0.5,0.875

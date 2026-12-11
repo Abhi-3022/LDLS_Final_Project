@@ -1,0 +1,7 @@
+# GPU training environment (A100 on Param Rudra, or the RTX 5090 for debugging).
+# Install a CUDA build of torch first (cu121+ on the A100; cu128+ on the RTX 5090), then:
+transformers>=4.57
+peft>=0.13
+bitsandbytes>=0.45
+accelerate>=1.0
+safetensors

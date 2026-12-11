@@ -1,0 +1,5 @@
+# Training environment on the RTX 5090 (Python 3.11 via uv; see README).  Exact versions: requirements-bhaskera-lock.txt
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   uv pip install -e /data-store/rupinderk/Bhaskera[dev]        # github.com/dcll-iiitd/Bhaskera
+#   uv pip install bitsandbytes
+# Validated: torch 2.11.0+cu128, transformers 5.27.0, peft 0.22.0, bitsandbytes 0.50.2, Bhaskera commit 3e2af08df356fea3368d43b9ce1473dd0a1dd20f

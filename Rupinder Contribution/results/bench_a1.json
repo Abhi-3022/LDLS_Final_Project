@@ -1,0 +1,17 @@
+{
+  "G": 8,
+  "completion_tokens": 7528,
+  "decode_tokens_per_s": 73.62372929582021,
+  "mode": "a1",
+  "one_time_prefix_ms": 2078.7867999076843,
+  "one_time_prefix_tokens": 570,
+  "peak_rss_mb": 1609.5,
+  "prefill_tokens_per_s": 175.7640258625914,
+  "prefill_tokens_per_task": 77.7,
+  "prefill_tokens_per_task_excl_one_time_prefix": 20.7,
+  "rollouts_per_hour": 2729.4319534916626,
+  "shared_prefix_tokens": 570,
+  "tasks": 10,
+  "threads": 6,
+  "wall_s": 105.51646090006828
+}

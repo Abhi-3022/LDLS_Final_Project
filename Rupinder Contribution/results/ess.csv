@@ -1,0 +1,7 @@
+data,subset,N,seq_ESS,seq_ESS_frac,median_seq_logW,mean_token_log_ratio,token_trunc_ESS_frac
+"round0 data, pi_old = base (round 1)",all,1696,13.6,0.008,-9.3,-0.1321,0.892
+"round0 data, pi_old = base (round 1)",keep set (0<k<G),800,8.8,0.011,-6.53,-0.1222,0.898
+"round0 data (stale), pi_old = B2-r1 (round 2)",all,1696,2.5,0.0015,-9.95,-0.1456,0.889
+"round0 data (stale), pi_old = B2-r1 (round 2)",keep set (0<k<G),800,2.3,0.0029,-6.84,-0.144,0.896
+"round1 data (fresh, mu = DPO-r1), pi_old = B2-r1",all,1696,2.4,0.0014,-22.71,-0.2632,0.869
+"round1 data (fresh, mu = DPO-r1), pi_old = B2-r1",keep set (0<k<G),704,1.7,0.0024,-16.58,-0.2356,0.878

@@ -1,0 +1,20 @@
+{
+  "G": 8,
+  "completion_tokens": 41239,
+  "decode_tokens_per_s": 80.2215599071222,
+  "kv_bytes_per_cell": 32768,
+  "mean_attended_prompt_kv_mib_per_seq": 8.987092391304348,
+  "mean_attended_prompt_tokens_per_seq": 287.5869565217391,
+  "mode": "a1prune",
+  "one_time_prefix_ms": 2504.21950006485,
+  "one_time_prefix_tokens": 570,
+  "peak_rss_mb": 1633.6171875,
+  "prefill_tokens_per_s": 188.01165997037782,
+  "prefill_tokens_per_task": 36.80434782608695,
+  "prefill_tokens_per_task_excl_one_time_prefix": 24.41304347826087,
+  "rollouts_per_hour": 2535.0736340070985,
+  "shared_prefix_tokens": 570,
+  "tasks": 46,
+  "threads": 6,
+  "wall_s": 522.5883706998825
+}

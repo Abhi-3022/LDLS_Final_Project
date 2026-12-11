@@ -1,3 +1,10 @@
+> **Rupinder Kaur (PhD25016), individual contribution: a second, independent implementation of the project.**
+> The team's submitted pipeline and results are in the repository root (A100 on the cluster, bf16 LoRA).
+> This folder is a separate run of the same brief on different hardware: a Windows laptop CPU for sampling and
+> an RTX 5090 for training (NF4 + LoRA through the Bhaskera Stack). Its numbers differ from the team's and are
+> **not** used in the team report. Its own 4-page write-up and talk are in `report/`. Large data files
+> (rollouts, adapters, held-out outputs) are not uploaded; `results/hashes.sha256` lists them.
+
 # Final Project: Off-Policy RL with CPU Sampling and GPU Fine-Tuning
 
 - **Model family:** dense transformer, `meta-llama/Llama-3.2-1B-Instruct`
@@ -108,6 +115,10 @@ python train/train_pg.py --init-adapter runs/b2_r1/adapter \
 For analysis Q5 (2 more seeds of each DPO reference): `bash scripts/q5_seeds_5090.sh`. Copy the `runs/*_r2*`
 folders back.
 
+### Analysis Q4: LoRA targets
+`bash scripts/q4_targets_5090.sh` (5090) trains DPO round 1 with attention-only vs all projections. The report compares their training
+metrics (`runs/dpo_r1*/metrics.csv`). `scripts\q4_targets_eval.ps1` is the held-out evaluation, which was not run.
+
 ### Held-out evaluation (laptop, about 15 min per model)
 1. `powershell -File scripts\run_heldout_eval.ps1` evaluates 40 tasks from 4 templates never trained on,
    G = 16, seed 4242, A1 + pruning, for 7 models, and writes `results/heldout_table.csv`.
@@ -133,7 +144,7 @@ folders back.
 ### Analysis and plots (laptop, seconds)
 ```powershell
 python analysis\ess.py            # results/ess.csv (Q2)
-python analysis\make_plots.py     # results/plots/1..7_*.png
+python analysis\make_plots.py     # results/plots/*.png
 python scripts\hash_artifacts.py --check   # verify data files against results/hashes.sha256
 ```
 
@@ -150,7 +161,7 @@ python scripts\hash_artifacts.py --check   # verify data files against results/h
 
 ## 5. Deviations from the brief (declared)
 1. **GPU:** all GPU jobs ran on our own RTX 5090, not the SLURM queue. The 40-minute cap per job (`timeout 40m`)
-   and `gpu_budget.csv` were kept. Total: 22.0 GPU minutes with the bonus round (18.1 before it), including the first run that was later archived.
+   and `gpu_budget.csv` were kept. Total: 25.7 GPU minutes, including the bonus round, the LoRA-target runs and the first run that was later archived. The minutes of two early debugging scripts are estimates.
    `scripts/slurm/job.sbatch` is the template for the cluster.
 2. **Two training stacks:** rounds 1–2 were first trained with plain PyTorch + PEFT
    (`archive_plain_stack/`), then rerun with the Bhaskera Stack. `bhaskera_check_5090.sh` shows the two give
@@ -162,7 +173,7 @@ python scripts\hash_artifacts.py --check   # verify data files against results/h
    in a different batch changes log-probs by 0.1–0.5. Replaying with the batching used when sampling
    reproduces them to < 1e-6.
 5. **C5 is not near-identical.** The base-model control (no adapter) already disagrees on greedy outputs, so
-   most of the gap is Q4_K_M vs bf16, not the adapter conversion.
+   most of the gap is Q4_K_M vs NF4, not the adapter conversion.
 6. **The pruning keyword table** was built from all training questions. The held-out set has 4 templates
    (40 tasks).
 

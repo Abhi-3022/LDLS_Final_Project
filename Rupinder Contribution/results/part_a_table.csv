@@ -1,0 +1,4 @@
+run,tasks,rollouts_per_hour,prefill_tokens_per_task,decode_tokens_per_s,peak_rss_mb,attended_prompt_tokens_per_seq,attended_prompt_kv_mib_per_seq,mean_reward,reward_tier1,reward_tier2,reward_tier3,reward_tier4
+naive,46,717,4755.3,38.4,1610,594.4,18.58,0.141,0.453,0.188,0.062,0.016
+a1,46,2396,36.8,77.0,1611,594.4,18.58,0.13,0.422,0.175,0.042,0.023
+a1prune,46,2700,36.8,79.9,1610,287.6,8.99,0.22,0.656,0.388,0.052,0.023
