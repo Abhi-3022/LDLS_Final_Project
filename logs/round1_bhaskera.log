@@ -1,0 +1,206 @@
+old results moved to archive_plain_stack/
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 49.70it/s]Loading weights:  52%|█████▏    | 76/146 [00:00<00:00, 429.28it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 482.82it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1962.18it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1762.96it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2383.77it/s]
+  batch 20/106  0.1 min
+  batch 40/106  0.2 min
+  batch 60/106  0.2 min
+  batch 80/106  0.3 min
+  batch 100/106  0.3 min
+  batch 106/106  0.4 min
+{
+ "tokens": 166847,
+ "mean": -0.13210803270339966,
+ "std": 0.5939623117446899,
+ "mean_abs": 0.270923912525177,
+ "quantiles_1_5_25_50_75_95_99": [
+  -2.558912992477417,
+  -1.1530020236968994,
+  -0.12322348356246948,
+  -0.0007601832039654255,
+  0.009034792892634869,
+  0.439311146736145,
+  1.1154160499572754
+ ],
+ "frac_truncated_at_C": 0.026605213060975075,
+ "frac_ratio_below_1_over_C": 0.09255785495042801,
+ "C": 2.0,
+ "minutes": 0.3604960680007935
+}
+wrote 212 rows -> rollouts/prepass1_round0.jsonl
+101 pairs
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 49.56it/s]Loading weights:  51%|█████▏    | 75/146 [00:00<00:00, 426.69it/s]Loading weights:  96%|█████████▌| 140/146 [00:00<00:00, 522.83it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 474.06it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1656.05it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2810.49it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3620.98it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+reference log-probs (base) for 101 pairs: 0.1 min
+  step 0 epoch 0: loss 0.6943  margin -0.0024  acc 0.38  0.1 min
+  step 1 epoch 0: loss 0.6933  margin -0.0002  acc 0.38  0.1 min
+  step 2 epoch 0: loss 0.6613  margin +0.0652  acc 0.88  0.2 min
+  step 3 epoch 0: loss 0.6628  margin +0.0634  acc 0.88  0.2 min
+  step 4 epoch 0: loss 0.6541  margin +0.0816  acc 0.75  0.2 min
+  step 5 epoch 0: loss 0.5991  margin +0.2085  acc 1.00  0.2 min
+  step 6 epoch 0: loss 0.6882  margin +0.0230  acc 0.62  0.2 min
+  step 7 epoch 0: loss 0.6250  margin +0.1784  acc 0.62  0.2 min
+  step 8 epoch 0: loss 0.6436  margin +0.1298  acc 0.75  0.2 min
+  step 9 epoch 0: loss 0.5882  margin +0.2581  acc 0.75  0.2 min
+  step 10 epoch 0: loss 0.6401  margin +0.1313  acc 0.75  0.2 min
+  step 11 epoch 0: loss 0.5778  margin +0.2938  acc 0.62  0.2 min
+  step 12 epoch 0: loss 0.5032  margin +0.4683  acc 1.00  0.2 min
+  step 13 epoch 1: loss 0.2985  margin +1.3426  acc 0.88  0.3 min
+  step 14 epoch 1: loss 0.3468  margin +1.1222  acc 1.00  0.3 min
+  step 15 epoch 1: loss 0.2149  margin +2.4467  acc 1.00  0.3 min
+  step 16 epoch 1: loss 0.2006  margin +1.9422  acc 1.00  0.3 min
+  step 17 epoch 1: loss 0.3559  margin +1.5071  acc 0.75  0.3 min
+  step 18 epoch 1: loss 0.2201  margin +2.1507  acc 1.00  0.3 min
+  step 19 epoch 1: loss 0.1514  margin +2.8037  acc 1.00  0.3 min
+  step 20 epoch 1: loss 0.1455  margin +3.5376  acc 1.00  0.3 min
+  step 21 epoch 1: loss 0.0659  margin +3.5552  acc 1.00  0.3 min
+  step 22 epoch 1: loss 0.0988  margin +7.1286  acc 0.88  0.3 min
+  step 23 epoch 1: loss 0.1222  margin +2.8004  acc 1.00  0.3 min
+  step 24 epoch 1: loss 0.1537  margin +5.4849  acc 0.88  0.4 min
+  step 25 epoch 1: loss 0.0994  margin +3.7661  acc 1.00  0.4 min
+saved adapter -> runs/dpo_r1/adapter  (0.4 min)
+rollouts/round0_scored.jsonl: 100 groups with signal
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 49.24it/s]Loading weights:  51%|█████▏    | 75/146 [00:00<00:00, 428.35it/s]Loading weights:  98%|█████████▊| 143/146 [00:00<00:00, 540.38it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 479.20it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1634.93it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1825.30it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2931.71it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+  step 0 check: mean |log pi_theta - log pi_old| = 1.31e-02 (should be ~0: same model as the prepass, before any update)
+  step 0 pass 0: loss +0.2411  kl 0.0005  clip 0.001  w 0.966  trunc 0.023  0.1 min
+  step 1 pass 0: loss +0.3252  kl 0.0010  clip 0.005  w 0.971  trunc 0.027  0.1 min
+  step 2 pass 0: loss +0.3589  kl 0.0025  clip 0.011  w 0.951  trunc 0.023  0.2 min
+  step 3 pass 0: loss +0.1783  kl 0.0044  clip 0.018  w 0.975  trunc 0.026  0.2 min
+  step 4 pass 0: loss +0.1009  kl 0.0115  clip 0.023  w 0.958  trunc 0.028  0.2 min
+  step 5 pass 0: loss +0.1119  kl 0.0339  clip 0.055  w 0.970  trunc 0.024  0.2 min
+  step 6 pass 0: loss +0.3772  kl 0.0061  clip 0.027  w 0.956  trunc 0.024  0.2 min
+  step 7 pass 0: loss +0.0748  kl 0.0141  clip 0.024  w 0.959  trunc 0.016  0.2 min
+  step 8 pass 0: loss -0.1853  kl 0.0098  clip 0.028  w 0.955  trunc 0.031  0.3 min
+  step 9 pass 0: loss -0.0606  kl 0.0104  clip 0.039  w 0.952  trunc 0.025  0.3 min
+  step 10 pass 0: loss +0.1770  kl 0.0109  clip 0.033  w 0.960  trunc 0.026  0.3 min
+  step 11 pass 0: loss +0.1523  kl 0.0089  clip 0.038  w 0.951  trunc 0.023  0.3 min
+  step 12 pass 0: loss +0.2070  kl 0.0070  clip 0.030  w 0.958  trunc 0.028  0.4 min
+  step 13 pass 0: loss +0.3500  kl 0.0065  clip 0.032  w 0.965  trunc 0.032  0.4 min
+  step 14 pass 0: loss +0.1414  kl 0.0048  clip 0.026  w 0.957  trunc 0.025  0.4 min
+  step 15 pass 0: loss +0.0897  kl 0.0045  clip 0.021  w 0.956  trunc 0.023  0.4 min
+  step 16 pass 0: loss -0.0880  kl 0.0044  clip 0.026  w 0.951  trunc 0.024  0.4 min
+  step 17 pass 0: loss +0.1567  kl 0.0065  clip 0.040  w 0.956  trunc 0.026  0.5 min
+  step 18 pass 0: loss +0.0989  kl 0.0067  clip 0.042  w 0.966  trunc 0.024  0.5 min
+  step 19 pass 0: loss +0.1877  kl 0.0069  clip 0.042  w 0.946  trunc 0.029  0.5 min
+  step 20 pass 0: loss +0.0827  kl 0.0059  clip 0.031  w 0.961  trunc 0.029  0.5 min
+  step 21 pass 0: loss +0.0817  kl 0.0071  clip 0.037  w 0.950  trunc 0.020  0.5 min
+  step 22 pass 0: loss +0.0995  kl 0.0055  clip 0.026  w 0.967  trunc 0.030  0.6 min
+  step 23 pass 0: loss +0.2070  kl 0.0066  clip 0.034  w 0.956  trunc 0.024  0.6 min
+  step 24 pass 0: loss +0.2861  kl 0.0067  clip 0.032  w 0.957  trunc 0.025  0.6 min
+  step 25 pass 1: loss +0.1420  kl 0.0069  clip 0.036  w 0.955  trunc 0.023  0.6 min
+  step 26 pass 1: loss +0.1367  kl 0.0060  clip 0.043  w 0.959  trunc 0.024  0.6 min
+  step 27 pass 1: loss +0.0489  kl 0.0055  clip 0.037  w 0.964  trunc 0.023  0.7 min
+  step 28 pass 1: loss +0.0595  kl 0.0080  clip 0.049  w 0.963  trunc 0.029  0.7 min
+  step 29 pass 1: loss +0.4191  kl 0.0566  clip 0.059  w 0.941  trunc 0.020  0.7 min
+  step 30 pass 1: loss +0.4491  kl 0.1479  clip 0.083  w 0.961  trunc 0.024  0.7 min
+  step 31 pass 1: loss +0.1199  kl 0.0076  clip 0.059  w 0.958  trunc 0.020  0.7 min
+  step 32 pass 1: loss -0.1440  kl 0.0117  clip 0.074  w 0.944  trunc 0.030  0.7 min
+  step 33 pass 1: loss -0.0117  kl 0.0075  clip 0.051  w 0.968  trunc 0.023  0.8 min
+  step 34 pass 1: loss +0.4898  kl 0.0100  clip 0.065  w 0.967  trunc 0.029  0.8 min
+  step 35 pass 1: loss +0.1356  kl 0.0083  clip 0.049  w 0.958  trunc 0.033  0.8 min
+  step 36 pass 1: loss +0.1353  kl 0.0168  clip 0.058  w 0.964  trunc 0.026  0.8 min
+  step 37 pass 1: loss +0.0609  kl 0.0087  clip 0.049  w 0.943  trunc 0.029  0.9 min
+  step 38 pass 1: loss -0.0917  kl 0.0102  clip 0.058  w 0.958  trunc 0.025  0.9 min
+  step 39 pass 1: loss +0.1893  kl 0.1781  clip 0.067  w 0.960  trunc 0.024  0.9 min
+  step 40 pass 1: loss +0.1058  kl 0.0119  clip 0.049  w 0.970  trunc 0.021  0.9 min
+  step 41 pass 1: loss +0.1730  kl 0.0095  clip 0.051  w 0.954  trunc 0.022  0.9 min
+  step 42 pass 1: loss -0.0214  kl 0.0154  clip 0.068  w 0.965  trunc 0.024  1.0 min
+  step 43 pass 1: loss +0.1622  kl 0.0087  clip 0.054  w 0.974  trunc 0.025  1.0 min
+  step 44 pass 1: loss +0.1104  kl 0.0093  clip 0.061  w 0.957  trunc 0.023  1.0 min
+  step 45 pass 1: loss +0.1067  kl 0.0111  clip 0.054  w 0.958  trunc 0.033  1.0 min
+  step 46 pass 1: loss +0.1888  kl 0.0154  clip 0.072  w 0.949  trunc 0.025  1.0 min
+  step 47 pass 1: loss +0.2884  kl 0.0099  clip 0.053  w 0.959  trunc 0.029  1.1 min
+  step 48 pass 1: loss +0.1405  kl 0.0376  clip 0.087  w 0.948  trunc 0.022  1.1 min
+  step 49 pass 1: loss +0.0369  kl 0.0254  clip 0.081  w 0.968  trunc 0.029  1.1 min
+saved adapter -> runs/b2_r1/adapter  (1.1 min)
+rollouts/round0_scored.jsonl: 100 groups with signal
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 48.77it/s]Loading weights:  51%|█████▏    | 75/146 [00:00<00:00, 422.68it/s]Loading weights:  96%|█████████▌| 140/146 [00:00<00:00, 520.91it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 471.21it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2196.30it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1768.44it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3206.30it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+  step 0 pass 0: loss +0.3112  kl 0.0005  clip 0.139  w 1.000  trunc 0.000  0.1 min
+  step 1 pass 0: loss +0.4023  kl 0.0011  clip 0.146  w 1.000  trunc 0.000  0.1 min
+  step 2 pass 0: loss +0.4214  kl 0.0026  clip 0.171  w 1.000  trunc 0.000  0.2 min
+  step 3 pass 0: loss +0.2372  kl 0.0053  clip 0.131  w 1.000  trunc 0.000  0.2 min
+  step 4 pass 0: loss +0.1426  kl 0.0649  clip 0.182  w 1.000  trunc 0.000  0.2 min
+  step 5 pass 0: loss +0.1696  kl 0.1019  clip 0.086  w 1.000  trunc 0.000  0.2 min
+  step 6 pass 0: loss +0.4521  kl 0.0342  clip 0.155  w 1.000  trunc 0.000  0.2 min
+  step 7 pass 0: loss +0.1100  kl 0.0947  clip 0.162  w 1.000  trunc 0.000  0.2 min
+  step 8 pass 0: loss -0.1305  kl 0.0524  clip 0.196  w 1.000  trunc 0.000  0.3 min
+  step 9 pass 0: loss -0.0118  kl 0.0470  clip 0.144  w 1.000  trunc 0.000  0.3 min
+  step 10 pass 0: loss +0.2072  kl 0.0791  clip 0.161  w 1.000  trunc 0.000  0.3 min
+  step 11 pass 0: loss +0.1942  kl 0.0531  clip 0.172  w 1.000  trunc 0.000  0.3 min
+  step 12 pass 0: loss +0.2552  kl 0.0721  clip 0.190  w 1.000  trunc 0.000  0.4 min
+  step 13 pass 0: loss +0.4175  kl 0.1349  clip 0.193  w 1.000  trunc 0.000  0.4 min
+  step 14 pass 0: loss +0.1998  kl 0.0296  clip 0.170  w 1.000  trunc 0.000  0.4 min
+  step 15 pass 0: loss +0.1253  kl 0.0232  clip 0.169  w 1.000  trunc 0.000  0.4 min
+  step 16 pass 0: loss -0.0431  kl 0.0381  clip 0.150  w 1.000  trunc 0.000  0.4 min
+  step 17 pass 0: loss +0.2031  kl 0.0321  clip 0.154  w 1.000  trunc 0.000  0.5 min
+  step 18 pass 0: loss +0.1537  kl 0.0438  clip 0.135  w 1.000  trunc 0.000  0.5 min
+  step 19 pass 0: loss +0.2411  kl 0.0431  clip 0.183  w 1.000  trunc 0.000  0.5 min
+  step 20 pass 0: loss +0.1380  kl 0.0433  clip 0.145  w 1.000  trunc 0.000  0.5 min
+  step 21 pass 0: loss +0.1215  kl 0.0409  clip 0.141  w 1.000  trunc 0.000  0.5 min
+  step 22 pass 0: loss +0.1202  kl 0.0428  clip 0.125  w 1.000  trunc 0.000  0.6 min
+  step 23 pass 0: loss +0.2477  kl 0.0674  clip 0.133  w 1.000  trunc 0.000  0.6 min
+  step 24 pass 0: loss +0.3452  kl 0.0421  clip 0.158  w 1.000  trunc 0.000  0.6 min
+  step 25 pass 1: loss +0.1848  kl 0.0670  clip 0.153  w 1.000  trunc 0.000  0.6 min
+  step 26 pass 1: loss +0.1650  kl 0.0966  clip 0.163  w 1.000  trunc 0.000  0.6 min
+  step 27 pass 1: loss +0.0884  kl 0.0457  clip 0.156  w 1.000  trunc 0.000  0.7 min
+  step 28 pass 1: loss +0.0992  kl 0.1174  clip 0.170  w 1.000  trunc 0.000  0.7 min
+  step 29 pass 1: loss +0.4708  kl 0.6473  clip 0.180  w 1.000  trunc 0.000  0.7 min
+  step 30 pass 1: loss +0.4895  kl 0.1137  clip 0.156  w 1.000  trunc 0.000  0.7 min
+  step 31 pass 1: loss +0.1537  kl 0.0670  clip 0.124  w 1.000  trunc 0.000  0.7 min
+  step 32 pass 1: loss -0.0841  kl 0.0787  clip 0.213  w 1.000  trunc 0.000  0.7 min
+  step 33 pass 1: loss +0.0260  kl 0.0590  clip 0.145  w 1.000  trunc 0.000  0.8 min
+  step 34 pass 1: loss +0.5539  kl 0.0607  clip 0.153  w 1.000  trunc 0.000  0.8 min
+  step 35 pass 1: loss +0.1773  kl 0.1142  clip 0.168  w 1.000  trunc 0.000  0.8 min
+  step 36 pass 1: loss +0.1682  kl 0.0814  clip 0.149  w 1.000  trunc 0.000  0.8 min
+  step 37 pass 1: loss +1.3531  kl 62.8113  clip 0.187  w 1.000  trunc 0.000  0.9 min
+  step 38 pass 1: loss -0.0561  kl 0.0504  clip 0.148  w 1.000  trunc 0.000  0.9 min
+  step 39 pass 1: loss +0.2340  kl 0.0753  clip 0.153  w 1.000  trunc 0.000  0.9 min
+  step 40 pass 1: loss +0.1311  kl 0.0398  clip 0.122  w 1.000  trunc 0.000  0.9 min
+  step 41 pass 1: loss +0.2091  kl 0.0524  clip 0.149  w 1.000  trunc 0.000  0.9 min
+  step 42 pass 1: loss +0.0141  kl 0.2159  clip 0.104  w 1.000  trunc 0.000  1.0 min
+  step 43 pass 1: loss +0.1867  kl 0.0737  clip 0.128  w 1.000  trunc 0.000  1.0 min
+  step 44 pass 1: loss +0.1471  kl 0.0396  clip 0.166  w 1.000  trunc 0.000  1.0 min
+  step 45 pass 1: loss +0.1428  kl 0.0810  clip 0.174  w 1.000  trunc 0.000  1.0 min
+  step 46 pass 1: loss +0.2307  kl 0.0760  clip 0.168  w 1.000  trunc 0.000  1.0 min
+  step 47 pass 1: loss +0.3272  kl 0.0507  clip 0.180  w 1.000  trunc 0.000  1.1 min
+  step 48 pass 1: loss +0.1671  kl 0.2393  clip 0.145  w 1.000  trunc 0.000  1.1 min
+  step 49 pass 1: loss +0.0882  kl 0.0993  clip 0.164  w 1.000  trunc 0.000  1.1 min
+saved adapter -> runs/naive_r1/adapter  (1.1 min)
+date,purpose,minutes,outcome
+2026-11-29,prepass round0_scored.jsonl,0.3,ok
+2026-11-29,dpo dpo_r1,0.4,ok
+2026-11-29,b2 b2_r1,1.2,ok
+2026-11-29,naive naive_r1,1.2,ok
+2026-11-29,c5 merged-HF dpo_r1,0.2,ok
+2026-11-29,c5 merged-HF b2_r1,0.1,ok
+2026-11-29,c5 merged-HF base,0.1,ok
+2026-11-29,c5 merged-HF base,0.1,ok
+2026-11-30,prepass round1_scored.jsonl,0.9,ok
+2026-11-30,prepass round0_scored.jsonl,0.8,ok
+2026-11-30,dpo dpo_r2,0.4,ok
+2026-11-30,dpo dpo_r2_refbase,0.4,ok
+2026-11-30,b2 b2_r2,2.3,ok
+2026-12-10,prepass round0_scored.jsonl,0.4,ok
+2026-12-10,dpo dpo_r1,0.4,ok
+2026-12-10,b2 b2_r1,1.1,ok
+2026-12-10,naive naive_r1,1.1,ok
+round 1 finished: adapters in runs/dpo_r1, runs/b2_r1, runs/naive_r1
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 13448.30it/s]
+greedy outputs for 20 prompts -> runs/c5/hf_dpo_r1.jsonl
+{"adapter": "runs/dpo_r1/adapter", "completions": 20, "tokens": 960, "mean_logprob": -0.5763887882232666, "perplexity": 1.7796002994595759}
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 14372.15it/s]
+greedy outputs for 20 prompts -> runs/c5/hf_b2_r1.jsonl
+{"adapter": "runs/b2_r1/adapter", "completions": 20, "tokens": 960, "mean_logprob": -0.4074756383895874, "perplexity": 1.503018829128923}
+round 1 (Bhaskera) finished: runs/dpo_r1 runs/b2_r1 runs/naive_r1 runs/c5

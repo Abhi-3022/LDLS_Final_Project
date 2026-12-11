@@ -1,0 +1,52 @@
+rollouts/round1_scored.jsonl: 88 groups with signal
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   6%|▌         | 9/146 [00:00<00:01, 89.97it/s]Loading weights:  52%|█████▏    | 76/146 [00:00<00:00, 423.70it/s]Loading weights:  99%|█████████▊| 144/146 [00:00<00:00, 538.94it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 480.30it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1393.13it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2614.50it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2987.09it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+  step 0 check: mean |log pi_theta - log pi_old| = 1.70e-02 (should be ~0: same model as the prepass, before any update)
+  step 0 pass 0: loss +0.5453  kl 0.0076  clip 0.001  w 0.872  trunc 0.025  0.1 min
+  step 1 pass 0: loss +0.1210  kl 0.0156  clip 0.007  w 0.879  trunc 0.020  0.1 min
+  step 2 pass 0: loss -0.0096  kl 0.0067  clip 0.006  w 0.887  trunc 0.022  0.2 min
+  step 3 pass 0: loss +0.0524  kl 0.0113  clip 0.013  w 0.901  trunc 0.023  0.2 min
+  step 4 pass 0: loss +0.0280  kl 0.0154  clip 0.015  w 0.884  trunc 0.019  0.2 min
+  step 5 pass 0: loss +0.0721  kl 0.0109  clip 0.011  w 0.890  trunc 0.030  0.2 min
+  step 6 pass 0: loss +0.1633  kl 0.0122  clip 0.016  w 0.891  trunc 0.024  0.2 min
+  step 7 pass 0: loss +0.2683  kl 0.0122  clip 0.027  w 0.905  trunc 0.015  0.3 min
+  step 8 pass 0: loss +0.0004  kl 0.0194  clip 0.034  w 0.885  trunc 0.025  0.3 min
+  step 9 pass 0: loss +0.0343  kl 0.0186  clip 0.030  w 0.896  trunc 0.021  0.3 min
+  step 10 pass 0: loss +0.1227  kl 0.0216  clip 0.040  w 0.891  trunc 0.020  0.3 min
+  step 11 pass 0: loss +0.1096  kl 0.0295  clip 0.031  w 0.889  trunc 0.028  0.3 min
+  step 12 pass 0: loss +0.2105  kl 0.0155  clip 0.031  w 0.899  trunc 0.020  0.4 min
+  step 13 pass 0: loss +0.0692  kl 0.1002  clip 0.037  w 0.881  trunc 0.018  0.4 min
+  step 14 pass 0: loss +0.1279  kl 0.0232  clip 0.048  w 0.887  trunc 0.021  0.4 min
+  step 15 pass 0: loss +0.0318  kl 0.0144  clip 0.028  w 0.898  trunc 0.023  0.4 min
+  step 16 pass 0: loss +0.2673  kl 0.2724  clip 0.057  w 0.877  trunc 0.024  0.4 min
+  step 17 pass 0: loss +0.3380  kl 0.0886  clip 0.060  w 0.881  trunc 0.021  0.5 min
+  step 18 pass 0: loss +0.1505  kl 0.0251  clip 0.065  w 0.892  trunc 0.024  0.5 min
+  step 19 pass 0: loss +0.1419  kl 0.0364  clip 0.072  w 0.882  trunc 0.028  0.5 min
+  step 20 pass 0: loss +0.0085  kl 0.0456  clip 0.051  w 0.894  trunc 0.022  0.5 min
+  step 21 pass 0: loss +0.3372  kl 0.0196  clip 0.045  w 0.901  trunc 0.020  0.5 min
+  step 22 pass 1: loss +0.2349  kl 0.0263  clip 0.065  w 0.902  trunc 0.025  0.6 min
+  step 23 pass 1: loss +0.2640  kl 0.0247  clip 0.058  w 0.892  trunc 0.022  0.6 min
+  step 24 pass 1: loss +0.1350  kl 0.0297  clip 0.076  w 0.880  trunc 0.022  0.6 min
+  step 25 pass 1: loss +0.1274  kl 0.0721  clip 0.122  w 0.878  trunc 0.025  0.6 min
+  step 26 pass 1: loss +0.1290  kl 0.0354  clip 0.089  w 0.887  trunc 0.014  0.6 min
+  step 27 pass 1: loss -0.0423  kl 0.0260  clip 0.082  w 0.897  trunc 0.027  0.7 min
+  step 28 pass 1: loss +0.0410  kl 0.0180  clip 0.069  w 0.891  trunc 0.018  0.7 min
+  step 29 pass 1: loss +0.0030  kl 0.0201  clip 0.063  w 0.904  trunc 0.023  0.7 min
+  step 30 pass 1: loss +0.1851  kl 0.0426  clip 0.124  w 0.882  trunc 0.031  0.7 min
+  step 31 pass 1: loss +0.1081  kl 0.0333  clip 0.103  w 0.871  trunc 0.026  0.7 min
+  step 32 pass 1: loss +0.0501  kl 0.0840  clip 0.064  w 0.894  trunc 0.015  0.8 min
+  step 33 pass 1: loss +0.3427  kl 0.5539  clip 0.120  w 0.890  trunc 0.019  0.8 min
+  step 34 pass 1: loss +0.3746  kl 0.0415  clip 0.131  w 0.889  trunc 0.025  0.8 min
+  step 35 pass 1: loss +0.0152  kl 0.0261  clip 0.085  w 0.886  trunc 0.019  0.8 min
+  step 36 pass 1: loss +0.1524  kl 0.0422  clip 0.132  w 0.887  trunc 0.026  0.8 min
+  step 37 pass 1: loss +0.0103  kl 0.0276  clip 0.078  w 0.898  trunc 0.022  0.9 min
+  step 38 pass 1: loss -0.0162  kl 0.0296  clip 0.071  w 0.893  trunc 0.019  0.9 min
+  step 39 pass 1: loss +0.1391  kl 0.0353  clip 0.129  w 0.887  trunc 0.027  0.9 min
+  step 40 pass 1: loss +0.2758  kl 0.0295  clip 0.089  w 0.893  trunc 0.023  0.9 min
+  step 41 pass 1: loss +0.0706  kl 0.0254  clip 0.089  w 0.889  trunc 0.026  0.9 min
+  step 42 pass 1: loss +0.0286  kl 0.0295  clip 0.069  w 0.879  trunc 0.012  1.0 min
+  step 43 pass 1: loss +0.0813  kl 0.0387  clip 0.082  w 0.897  trunc 0.022  1.0 min
+saved adapter -> runs/b2_r2_fresh/adapter  (1.0 min)

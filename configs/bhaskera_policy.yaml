@@ -1,0 +1,21 @@
+# Bhaskera config for the policy model (the brief: fine-tuning uses the Bhaskera Stack).
+# Bhaskera builds the model (HF load -> structural introspection -> QLoRA NF4 -> PEFT LoRA) with
+# bhaskera.models.loader.build_model.  Its own trainer optimises cross-entropy only (SFT / CPT; its docs list the RL
+# loop as future work), so DPO and the off-policy clipped PG (losses/losses.py) run on top of the model it builds.
+# train/model_utils.py fills in model.name, attn_impl, dtype, quantization and the LoRA rank / alpha per job.
+model:
+  name: models/Llama-3.2-1B-Instruct
+  dtype: bfloat16
+  attn_impl: sdpa             # the 4D pruning mask needs SDPA / eager (FlashAttention varlen cannot take it)
+  quantization: qlora         # NF4, double quant, bf16 compute (Bhaskera's QLoRA config)
+  use_liger_kernel: false     # our losses need per-token log-probs, not a fused CE
+  fused_linear_ce: false
+lora:
+  enabled: true
+  r: 16
+  alpha: 32
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]   # attention + MLP (dense family)
+training:
+  distributed:
+    strategy: ddp             # single GPU; Bhaskera's QLoRA requires DDP, LoRA adapters stay fp32

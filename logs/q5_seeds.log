@@ -1,0 +1,125 @@
+81 pairs
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   8%|▊         | 12/146 [00:00<00:01, 117.23it/s]Loading weights:  55%|█████▌    | 81/146 [00:00<00:00, 450.32it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 494.14it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2270.17it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1711.96it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3358.51it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+reference log-probs (init) for 81 pairs: 0.1 min
+  step 0 epoch 0: loss 0.7032  margin -0.0155  acc 0.50  0.1 min
+  step 1 epoch 0: loss 0.6578  margin +0.3738  acc 0.50  0.2 min
+  step 2 epoch 0: loss 0.5902  margin +0.3723  acc 0.62  0.2 min
+  step 3 epoch 0: loss 0.5249  margin +0.8651  acc 0.62  0.2 min
+  step 4 epoch 0: loss 0.4130  margin +1.2799  acc 0.62  0.2 min
+  step 5 epoch 0: loss 0.3727  margin +1.2302  acc 0.75  0.2 min
+  step 6 epoch 0: loss 0.8255  margin +0.0810  acc 0.50  0.2 min
+  step 7 epoch 0: loss 0.4124  margin +1.0695  acc 0.88  0.2 min
+  step 8 epoch 0: loss 0.6060  margin +0.9208  acc 0.75  0.2 min
+  step 9 epoch 0: loss 0.2195  margin +2.1606  acc 1.00  0.2 min
+  step 10 epoch 0: loss 0.6714  margin +0.0440  acc 1.00  0.2 min
+  step 11 epoch 1: loss 0.1777  margin +4.2015  acc 0.88  0.2 min
+  step 12 epoch 1: loss 0.3163  margin +2.3642  acc 0.88  0.2 min
+  step 13 epoch 1: loss 0.1984  margin +4.0677  acc 0.88  0.3 min
+  step 14 epoch 1: loss 0.0654  margin +4.0282  acc 1.00  0.3 min
+  step 15 epoch 1: loss 0.2715  margin +3.3453  acc 0.88  0.3 min
+  step 16 epoch 1: loss 0.0527  margin +4.1638  acc 1.00  0.3 min
+  step 17 epoch 1: loss 0.0695  margin +5.6755  acc 1.00  0.3 min
+  step 18 epoch 1: loss 0.0439  margin +3.9783  acc 1.00  0.3 min
+  step 19 epoch 1: loss 0.0388  margin +4.0999  acc 1.00  0.3 min
+  step 20 epoch 1: loss 0.0328  margin +6.2179  acc 1.00  0.3 min
+  step 21 epoch 1: loss 0.0000  margin +11.2450  acc 1.00  0.3 min
+saved adapter -> runs/dpo_r2_s1/adapter  (0.3 min)
+81 pairs
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   6%|▌         | 9/146 [00:00<00:01, 89.77it/s]Loading weights:  52%|█████▏    | 76/146 [00:00<00:00, 430.31it/s]Loading weights:  98%|█████████▊| 143/146 [00:00<00:00, 538.84it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 482.71it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1965.47it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2848.91it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2801.00it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+reference log-probs (base) for 81 pairs: 0.1 min
+  step 0 epoch 0: loss 1.0351  margin -0.4069  acc 0.38  0.1 min
+  step 1 epoch 0: loss 0.6341  margin +1.0129  acc 0.62  0.1 min
+  step 2 epoch 0: loss 0.7562  margin +0.0493  acc 0.50  0.1 min
+  step 3 epoch 0: loss 0.3906  margin +1.2472  acc 0.88  0.2 min
+  step 4 epoch 0: loss 0.3128  margin +1.3806  acc 1.00  0.2 min
+  step 5 epoch 0: loss 0.8832  margin -0.1896  acc 0.50  0.2 min
+  step 6 epoch 0: loss 0.3979  margin +1.3522  acc 0.62  0.2 min
+  step 7 epoch 0: loss 0.6514  margin +0.6183  acc 0.75  0.2 min
+  step 8 epoch 0: loss 0.9202  margin -0.0250  acc 0.62  0.2 min
+  step 9 epoch 0: loss 0.2736  margin +1.6275  acc 0.88  0.2 min
+  step 10 epoch 0: loss 0.6343  margin +0.1214  acc 1.00  0.2 min
+  step 11 epoch 1: loss 0.2006  margin +2.8421  acc 1.00  0.2 min
+  step 12 epoch 1: loss 0.2567  margin +1.7195  acc 1.00  0.2 min
+  step 13 epoch 1: loss 0.0814  margin +3.0574  acc 1.00  0.2 min
+  step 14 epoch 1: loss 0.1943  margin +2.3483  acc 1.00  0.3 min
+  step 15 epoch 1: loss 0.1209  margin +2.7429  acc 1.00  0.3 min
+  step 16 epoch 1: loss 0.0553  margin +3.9827  acc 1.00  0.3 min
+  step 17 epoch 1: loss 0.1020  margin +4.2671  acc 1.00  0.3 min
+  step 18 epoch 1: loss 0.1015  margin +3.3389  acc 1.00  0.3 min
+  step 19 epoch 1: loss 0.1989  margin +3.5549  acc 0.88  0.3 min
+  step 20 epoch 1: loss 0.0325  margin +6.1818  acc 1.00  0.3 min
+  step 21 epoch 1: loss 0.0000  margin +10.9783  acc 1.00  0.3 min
+saved adapter -> runs/dpo_r2_refbase_s1/adapter  (0.3 min)
+81 pairs
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 49.77it/s]Loading weights:  51%|█████▏    | 75/146 [00:00<00:00, 431.02it/s]Loading weights:  96%|█████████▌| 140/146 [00:00<00:00, 528.35it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 478.67it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2008.63it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1804.88it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3162.22it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+reference log-probs (init) for 81 pairs: 0.1 min
+  step 0 epoch 0: loss 0.7163  margin -0.0448  acc 0.25  0.1 min
+  step 1 epoch 0: loss 0.8277  margin -0.1372  acc 0.25  0.2 min
+  step 2 epoch 0: loss 0.7116  margin +0.0888  acc 0.38  0.2 min
+  step 3 epoch 0: loss 0.3649  margin +1.3092  acc 0.75  0.2 min
+  step 4 epoch 0: loss 0.3958  margin +1.2856  acc 0.88  0.2 min
+  step 5 epoch 0: loss 0.2985  margin +1.4895  acc 0.88  0.2 min
+  step 6 epoch 0: loss 0.3617  margin +1.3653  acc 0.88  0.2 min
+  step 7 epoch 0: loss 0.5455  margin +1.0588  acc 0.75  0.2 min
+  step 8 epoch 0: loss 0.9915  margin +1.4294  acc 0.50  0.2 min
+  step 9 epoch 0: loss 0.4372  margin +1.3771  acc 0.88  0.2 min
+  step 10 epoch 0: loss 1.3769  margin -1.0861  acc 0.00  0.2 min
+  step 11 epoch 1: loss 0.0396  margin +6.2222  acc 1.00  0.2 min
+  step 12 epoch 1: loss 0.0728  margin +5.1921  acc 1.00  0.2 min
+  step 13 epoch 1: loss 0.2087  margin +2.5726  acc 0.88  0.3 min
+  step 14 epoch 1: loss 0.1072  margin +4.6804  acc 1.00  0.3 min
+  step 15 epoch 1: loss 0.2519  margin +5.5599  acc 0.88  0.3 min
+  step 16 epoch 1: loss 0.4020  margin +2.0541  acc 0.88  0.3 min
+  step 17 epoch 1: loss 0.0946  margin +4.2131  acc 1.00  0.3 min
+  step 18 epoch 1: loss 0.0932  margin +3.8781  acc 1.00  0.3 min
+  step 19 epoch 1: loss 0.0565  margin +4.8008  acc 1.00  0.3 min
+  step 20 epoch 1: loss 0.0916  margin +5.6682  acc 1.00  0.3 min
+  step 21 epoch 1: loss 0.0034  margin +5.6819  acc 1.00  0.3 min
+saved adapter -> runs/dpo_r2_s2/adapter  (0.3 min)
+81 pairs
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/146 [00:00<00:02, 49.49it/s]Loading weights:  51%|█████▏    | 75/146 [00:00<00:00, 428.14it/s]Loading weights:  96%|█████████▌| 140/146 [00:00<00:00, 528.61it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 478.17it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2759.41it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1782.53it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2750.11it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+reference log-probs (base) for 81 pairs: 0.1 min
+  step 0 epoch 0: loss 0.9525  margin -0.3015  acc 0.25  0.1 min
+  step 1 epoch 0: loss 0.3543  margin +1.0416  acc 0.88  0.1 min
+  step 2 epoch 0: loss 0.7905  margin +0.1309  acc 0.62  0.1 min
+  step 3 epoch 0: loss 0.6256  margin +0.7211  acc 0.75  0.2 min
+  step 4 epoch 0: loss 0.4292  margin +0.8784  acc 0.75  0.2 min
+  step 5 epoch 0: loss 0.6685  margin +0.7454  acc 0.62  0.2 min
+  step 6 epoch 0: loss 0.5213  margin +0.9113  acc 0.62  0.2 min
+  step 7 epoch 0: loss 0.6278  margin +0.6356  acc 0.62  0.2 min
+  step 8 epoch 0: loss 0.7711  margin +1.0497  acc 0.62  0.2 min
+  step 9 epoch 0: loss 0.6289  margin +0.9119  acc 0.62  0.2 min
+  step 10 epoch 0: loss 0.7399  margin -0.0913  acc 0.00  0.2 min
+  step 11 epoch 1: loss 0.0423  margin +4.6488  acc 1.00  0.2 min
+  step 12 epoch 1: loss 0.1092  margin +2.9465  acc 1.00  0.2 min
+  step 13 epoch 1: loss 0.2038  margin +2.4078  acc 1.00  0.2 min
+  step 14 epoch 1: loss 0.1201  margin +3.0047  acc 1.00  0.3 min
+  step 15 epoch 1: loss 0.0508  margin +4.6565  acc 1.00  0.3 min
+  step 16 epoch 1: loss 0.0978  margin +3.5707  acc 1.00  0.3 min
+  step 17 epoch 1: loss 0.1185  margin +3.5517  acc 1.00  0.3 min
+  step 18 epoch 1: loss 0.0766  margin +4.0722  acc 1.00  0.3 min
+  step 19 epoch 1: loss 0.0274  margin +5.9046  acc 1.00  0.3 min
+  step 20 epoch 1: loss 0.1093  margin +6.3897  acc 0.88  0.3 min
+  step 21 epoch 1: loss 0.0049  margin +5.3224  acc 1.00  0.3 min
+saved adapter -> runs/dpo_r2_refbase_s2/adapter  (0.3 min)
+2026-12-10,dpo dpo_r2_s1,0.3,ok
+2026-12-10,dpo dpo_r2_refbase_s1,0.3,ok
+2026-12-10,dpo dpo_r2_s2,0.3,ok
+2026-12-10,dpo dpo_r2_refbase_s2,0.3,ok
+Q5 seeds finished: runs/dpo_r2_s1 runs/dpo_r2_s2 runs/dpo_r2_refbase_s1 runs/dpo_r2_refbase_s2
